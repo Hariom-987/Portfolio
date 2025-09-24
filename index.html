@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hariom Tiwari - Digital Portfolio</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="loading" id="loading">
+        <div class="loader"></div>
+    </div>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo" style="
+  height: 80px; 
+  width: 80px; 
+  border-radius: 50%; 
+  background: radial-gradient(circle at 30% 30%, #ffffff, #cccccc); 
+  box-shadow: inset -4px -4px 8px rgba(0,0,0,0.3),
+              inset 4px 4px 8px rgba(255,255,255,0.8),
+              6px 6px 12px rgba(0,0,0,0.5);
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+">
+  HT
+</div>
+
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hariom Tiwari</h1>
+            <p class="subtitle">Full Stack Developer & UI/UX Designer</p>
+            <p class="description">Passionate about creating innovative digital experiences that combine beautiful design with powerful functionality. Let's build something amazing together.</p>
+            <a href="#projects" class="cta-button">View My Work</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <img src="https://media.licdn.com/dms/image/v2/D5603AQFJja6FsZA_Mg/profile-displayphoto-crop_800_800/B56ZkLGQeUHQAM-/0/1756827816475?e=1760572800&v=beta&t=isB4qdS_dcgQ6l_aaIZzUz8ZPc43PiO5sUDeH_-otTo" style = "width: 200px;
+                height: 200px;
+                margin: 0 auto; border-radius: 50%;">
+            <div class="about-text">
+                <h3>Hello, I'm Hariom!</h3>
+                <p>I'm a passionate full-stack developer with over 2 years of experience creating web applications that solve real-world problems. My journey in tech started with curiosity and has evolved into a love for crafting digital experiences that users genuinely enjoy.</p>
+                <p>When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or hiking in the great outdoors. I believe in continuous learning and staying ahead of industry trends to deliver cutting-edge solutions.</p>
+                <p>My approach combines technical expertise with creative problem-solving, ensuring that every project not only functions flawlessly but also provides an exceptional user experience.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2 class="section-title">Skills & Expertise</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3>Frontend Development</h3>
+                <div class="skill-item">
+                    <div class="skill-name"><span>React/Next.js</span><span>90%</span></div>
+                    <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name"><span>JavaScript/TypeScript</span><span>88%</span></div>
+                    <div class="skill-bar"><div class="skill-progress" data-width="88"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name"><span>HTML/CSS</span><span>95%</span></div>
+                    <div class="skill-bar"><div class="skill-progress" data-width="95"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name"><span>Vue.js</span><span>75%</span></div>
+                    <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Backend Development</h3>
+                <div class="skill-item">
+                    <div class="skill-name"><span>Node.js</span><span>85%</span></div>
+                    <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name"><span>Python</span><span>80%</span></div>
+                    <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name"><span>MongoDB</span><span>78%</span></div>
+                    <div class="skill-bar"><div class="skill-progress" data-width="78"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name"><span>PostgreSQL</span><span>82%</span></div>
+                    <div class="skill-bar"><div class="skill-progress" data-width="82"></div></div>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Tools & Others</h3>
+                <div class="skill-item">
+                    <div class="skill-name"><span>Git/GitHub</span><span>90%</span></div>
+                    <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name"><span>Docker</span><span>70%</span></div>
+                    <div class="skill-bar"><div class="skill-progress" data-width="70"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name"><span>AWS/Cloud</span><span>75%</span></div>
+                    <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name"><span>UI/UX Design</span><span>80%</span></div>
+                    <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image">E-Commerce Platform</div>
+                <div class="project-content">
+                    <h3>Modern E-Commerce Platform</h3>
+                    <p>A full-featured e-commerce solution built with React and Node.js, featuring real-time inventory, secure payments, and admin dashboard.</p>
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">MongoDB</span>
+                        <span class="tag">Stripe</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">Live Demo</a>
+                        <a href="#" class="project-link">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">Task Manager</div>
+                <div class="project-content">
+                    <h3>Collaborative Task Manager</h3>
+                    <p>A productivity app with real-time collaboration, drag-and-drop functionality, and team management features.</p>
+                    <div class="project-tags">
+                        <span class="tag">Vue.js</span>
+                        <span class="tag">Socket.io</span>
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">JWT</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">Live Demo</a>
+                        <a href="#" class="project-link">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">Weather App</div>
+                <div class="project-content">
+                    <h3>AI Weather Forecast</h3>
+                    <p>An intelligent weather application that provides detailed forecasts with machine learning predictions and beautiful visualizations.</p>
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">TensorFlow</span>
+                        <span class="tag">Chart.js</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">Live Demo</a>
+                        <a href="#" class="project-link">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2 class="section-title">Let's Connect</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3>Get In Touch</h3>
+                <p>I'm always interested in new opportunities and exciting projects. Whether you have a question or just want to say hi, feel free to reach out!</p>
+                <div class="contact-item">
+                    <span>📧</span>
+                    <span>tiwariom9451@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <span>📱</span>
+                    <span>+91 94514 12958</span>
+                </div>
+                <div class="contact-item">
+                    <span>📍</span>
+                    <span>Prayagraj</span>
+                </div>
+                <div class="contact-item">
+                    <span>💼</span>
+                    <span><a href = "https://www.linkedin.com/in/hariom-tiwari-935253327/" style = "color : white; text-decoration: none;" >https://www.linkedin.com/in/hariom-tiwari-935253327/</a></span>
+                </div>
+            </div>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Hariom Tiwari. All rights reserved. </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
